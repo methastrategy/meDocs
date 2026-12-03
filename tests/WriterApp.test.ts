@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
-import { setupMockDom } from '../../../packages/studio-shell/tests/mock-dom.js';
+import { setupMockDom } from '../packages/studio-shell/tests/mock-dom.js';
 import { WriterApp } from '../src/components/WriterApp.js';
 
 describe('meDoc Studio — WriterApp Interface & Workflows', () => {
