@@ -95,7 +95,7 @@ export async function exportMarkdownToPdf(
   const pdfDoc = await PDFDocument.create();
   pdfDoc.setTitle(title);
   pdfDoc.setAuthor(author);
-  pdfDoc.setCreator('meDocs Studio (meCraft Suite)');
+  pdfDoc.setCreator('meDocs Studio (meApp Suite)');
 
   const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
   const helveticaBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);

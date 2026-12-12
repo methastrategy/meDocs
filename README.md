@@ -9,12 +9,12 @@
   <p>
     [![Status](https://img.shields.io/badge/Status-Active%20v1.0.4-10b981?style=for-the-badge)](https://medocument.vercel.app/)
     <a href="https://medocument.vercel.app/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
-    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Monorepo-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Monorepo" /></a>
+    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge" alt="MIT License" /></a>
   </p>
 </div>
 
-> **Active Production Studio:** Available on Web ([https://medocument.vercel.app/](https://medocument.vercel.app/)) and Windows (`medoc.exe` via [meCraft Releases](https://github.com/methastrategy/meCraft/releases)).
+> **Active Production Studio:** Available on Web ([https://medocument.vercel.app/](https://medocument.vercel.app/)) and Windows (`medoc.exe` via [meApp Releases](https://github.com/methastrategy/meCraft/releases)).
 
 ---
 
@@ -36,24 +36,24 @@ Word-class WYSIWYG A4 page editing on Web and Windows Desktop with pure client-s
 
 - **Supported Formats:** `MD` · `MARKDOWN` · `PDF` · `DOCX` · `TXT`
 - **Privacy Standard:** 100% In-Device RAM Execution — zero cloud uploads, zero telemetry.
-- **Repository Mirror:** [`methastrategy/meDocs`](https://github.com/methastrategy/meDocs) (synced from [`methastrategy/meCraft`](https://github.com/methastrategy/meCraft/tree/main/apps/medocs))
+- **Source repository:** [meDocs](https://github.com/methastrategy/meDocs).
 
 ---
 
 ## 🛠️ Build & Development
 
-This studio shares workspace packages (`@mecraft/core-bridge`, `@mecraft/ui-tokens`, `@mecraft/studio-shell`) from the main **meCraft** monorepo. To install dependencies and run locally, clone the monorepo:
+This repository includes the shared workspace packages. Install dependencies from the repository root:
 
 ```bash
-git clone https://github.com/methastrategy/meCraft.git
-cd meCraft
+git clone https://github.com/methastrategy/meDocs.git
+cd meDocs
 npm install
 
 # Run Web Dev Server
-npm run dev --workspace=@mecraft/medocs
+npm run dev
 
 # Typecheck
-npm run typecheck --workspace=@mecraft/medocs
+npm run typecheck
 ```
 
 ---
