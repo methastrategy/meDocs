@@ -1,7 +1,7 @@
 /**
  * @file meDocs (medocs)
  * meDocs Studio — Distraction-Free Pro Writing & KaTeX Typography Studio
- * Part of meApp Creative & Document Suite
+ * Part of meApps Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
